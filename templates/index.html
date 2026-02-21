@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Flip</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div id="orientation-warning">
+        <h2>🔄 Please Rotate Phone</h2>
+        <p>Neon Flip is played in Landscape mode.</p>
+    </div>
+
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        
+        <div id="ui-layer">
+            <h1 id="title">NEON FLIP</h1>
+            
+            <div id="mode-selector">
+                <p>Select Difficulty:</p>
+                <button class="mode-btn" id="btn-easy" onclick="setMode('EASY')">Easy</button>
+                <button class="mode-btn active" id="btn-normal" onclick="setMode('NORMAL')">Normal</button>
+                <button class="mode-btn" id="btn-hard" onclick="setMode('HARD')">Hard</button>
+            </div>
+
+            <p id="subtitle">Tap or Press SPACE to Start</p>
+            
+            <div id="submit-score-box" style="display: none;">
+                <input type="text" id="player-name" placeholder="Enter Name" maxlength="10">
+                <button onclick="submitScore()" id="submit-btn">Submit Score</button>
+            </div>
+
+            <div id="leaderboard">
+                <h3>🏆 Global Top 10</h3>
+                <ul id="score-list">
+                    <li>Loading...</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
